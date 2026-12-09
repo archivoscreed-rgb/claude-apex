@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="es-CR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tony's | Pizza, Pasta &amp; Grill — Heredia, Costa Rica</title>
+<meta name="description" content="Pizza de masa artesanal, pastas, grill y gelato propio en Heredia. Pizza, birra, gelato y música. Pedí por WhatsApp o reservá tu mesa.">
+<meta name="theme-color" content="#0B0B0C">
+<!-- QUITAR ESTA LÍNEA AL PUBLICAR EL SITIO DEFINITIVO: evita que la demo se indexe como el sitio oficial -->
+<meta name="robots" content="noindex, nofollow">
+
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Tony's | Pizza, Pasta &amp; Grill — Heredia">
+<meta property="og:description" content="Masa artesanal, salsa de la casa y gelato propio. Pizza, birra, gelato y música.">
+<meta property="og:image" content="img/hero-carbonara.webp">
+<meta property="og:locale" content="es_CR">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Yellowtail&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+
+<!-- Datos estructurados: ayudan a que Google muestre horario, menú y ubicación
+     en los resultados de búsqueda y en Google Maps.
+     Revisar telephone, address y openingHours antes de publicar. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Tony's | Pizza, Pasta & Grill",
+  "description": "Pizza de masa artesanal, pastas, grill y gelato propio en Heredia, Costa Rica.",
+  "servesCuisine": ["Pizza", "Italiana", "Pasta"],
+  "priceRange": "$$",
+  "image": "img/hero-carbonara.webp",
+  "telephone": "+506-0000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Heredia",
+    "addressRegion": "Heredia",
+    "addressCountry": "CR"
+  },
+  "sameAs": ["https://instagram.com/tonys_pizza_cr"],
+  "acceptsReservations": true,
+  "hasMenu": "#carta",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday"], "opens": "11:30", "closes": "22:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "11:30", "closes": "23:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "21:00" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="saltar" href="#carta">Saltar a la carta</a>
+
+<!-- ======================= ENCABEZADO ======================= -->
+<header class="encabezado">
+  <div class="envoltura encabezado__fila">
+    <a class="marca" href="#inicio" aria-label="Tony's Pizza, Pasta y Grill — inicio">
+      <span class="marca__script">Tony&rsquo;s</span>
+      <span class="marca__bajo">Pizza · Pasta · Grill</span>
+    </a>
+
+    <nav class="nav-escritorio" aria-label="Menú principal">
+      <a href="#carta">Carta</a>
+      <a href="#gelato">Gelato</a>
+      <a href="#masa">La masa</a>
+      <a href="#ambiente">El lugar</a>
+      <a href="#visitanos">Visitanos</a>
+    </nav>
+
+    <div class="encabezado__acciones">
+      <a class="boton boton--primario boton--chico" href="https://wa.me/50600000000?text=Hola%20Tony%27s%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Ordenar</a>
+      <button class="menu-boton" popovertarget="menu-movil" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav id="menu-movil" class="menu-movil" popover aria-label="Menú principal">
+  <div class="menu-movil__cabeza">
+    <span class="marca__script marca__script--chico">Tony&rsquo;s</span>
+    <button class="menu-cerrar" popovertarget="menu-movil" popovertargetaction="hide" aria-label="Cerrar menú">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <a href="#carta">Carta</a>
+  <a href="#gelato">Gelato</a>
+  <a href="#masa">La masa</a>
+  <a href="#ambiente">El lugar</a>
+  <a href="#pedir">Pedir</a>
+  <a href="#reservar">Reservar</a>
+  <a href="#visitanos">Visitanos</a>
+  <a class="boton boton--primario menu-movil__cta" href="https://wa.me/50600000000?text=Hola%20Tony%27s%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+</nav>
+
+<main>
+<!-- ======================= PORTADA ======================= -->
+<section class="portada" id="inicio">
+  <img class="portada__foto" src="img/hero-carbonara.webp" alt="Pizza carbonara de Tony's servida sobre tabla de madera oscura" width="1200" height="1438" fetchpriority="high" decoding="async">
+  <div class="portada__velo" aria-hidden="true"></div>
+
+  <div class="envoltura portada__texto">
+    <p class="portada__sobre entra" style="--i:0"><span class="punto" aria-hidden="true"></span> Heredia · Costa Rica</p>
+
+    <h1 class="portada__titulo">
+      <span class="portada__script">Tony&rsquo;s</span>
+      <span class="portada__grande">Pizza · Birra<br>Gelato · Música</span>
+    </h1>
+
+    <p class="portada__lema entra" style="--i:1">
+      Masa artesanal de fermentación lenta, salsa de tomate de la casa y gelato hecho aquí mismo.
+      Un clásico romano que se sirve en Heredia.
+    </p>
+
+    <div class="portada__acciones">
+      <a class="boton boton--primario entra" style="--i:2" href="https://wa.me/50600000000?text=Hola%20Tony%27s%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">
+        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6a11 11 0 01-4.3-3.8c-.5-.7-.9-1.5-.9-2.3 0-.8.4-1.4.6-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-.9c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.5.3 0 .1 0 .6-.2 1z"/></svg>
+        Pedir por WhatsApp
+      </a>
+      <a class="boton boton--linea entra" style="--i:3" href="#carta">Ver la carta</a>
+    </div>
+
+    <p class="portada__estado entra" style="--i:4" id="estado-horario" data-estado>
+      Abrimos todos los días · Lun a Jue 11:30–22:00 · Vie y Sáb 11:30–23:00 · Dom 12:00–21:00
+    </p>
+  </div>
+
+  <a class="portada__flecha" href="#favoritas" aria-label="Ver las favoritas de la casa">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+  </a>
+</section>
+
+<!-- ======================= TIRA DE VALOR ======================= -->
+<section class="tira" aria-label="Lo que nos distingue">
+  <div class="envoltura tira__grid">
+    <div class="tira__item">
+      <svg class="tira__icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 2 3 4 2 6 2-1 3.5-.5 4.5 1 1.3 2 .5 5-2 6.5-3 1.8-7 1.8-10 0C4 15 3.2 12 4.5 10c1-1.5 2.5-2 4.5-1-1-2-.5-4 3-6z"/></svg>
+      <h2>Masa artesanal</h2>
+      <p>Fermentación lenta y horneado al momento. Delgada, crujiente en el borde y liviana.</p>
+    </div>
+    <div class="tira__item">
+      <svg class="tira__icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10a5 5 0 1110 0c0 4-2 5-2 8H9c0-3-2-4-2-8z"/><path d="M9 21h6"/></svg>
+      <h2>Gelato propio</h2>
+      <p>Hecho en casa, en tanda pequeña. Viniste por la pizza, te quedás por el gelato.</p>
+    </div>
+    <div class="tira__item">
+      <svg class="tira__icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10h3l2 3v5h-5z"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="17.5" cy="18.5" r="1.5"/></svg>
+      <h2>Llevamos a tu casa</h2>
+      <p>Delivery en Heredia y alrededores, o pasá a recoger. Pedido directo por WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FAVORITAS (CARRUSEL) ======================= -->
+<section class="seccion" id="favoritas">
+  <div class="envoltura">
+    <p class="rotulo">Las que más se piden</p>
+    <h2 class="titulo">Favoritas de la casa</h2>
+    <p class="entrada">Deslizá para verlas. Todas sobre masa artesanal y salsa de tomate de la casa.</p>
+  </div>
+
+  <ul class="carrusel" tabindex="0" aria-label="Pizzas y platos destacados de Tony's">
+    <li class="carrusel__item">
+      <article class="plato">
+        <img class="plato__foto" src="img/pizza-margarita.webp" alt="Pizza Margarita con tomate, albahaca fresca y mozzarella" width="1000" height="991" loading="lazy" decoding="async">
+        <div class="plato__cuerpo">
+          <h3 class="plato__nombre">Margarita</h3>
+          <p class="plato__desc">Tomate cherry, tomate pera, albahaca, aceite de oliva, queso mozzarella y salsa de tomate de la casa.</p>
+          <p class="plato__precio">₡7.900 <span>mediana</span></p>
+        </div>
+      </article>
+    </li>
+    <li class="carrusel__item">
+      <article class="plato">
+        <img class="plato__foto" src="img/pizza-gorgonzola.webp" alt="Pizza Tentación Gorgonzola con jamón serrano, aceitunas negras y albahaca" width="1000" height="965" loading="lazy" decoding="async">
+        <div class="plato__cuerpo">
+          <h3 class="plato__nombre">Tentación Gorgonzola</h3>
+          <p class="plato__desc">Jamón serrano, queso gorgonzola, aceitunas negras, albahaca y salsa de tomate de la casa.</p>
+          <p class="plato__precio">₡10.900 <span>mediana</span></p>
+        </div>
+      </article>
+    </li>
+    <li class="carrusel__item">
+      <article class="plato">
+        <img class="plato__foto" src="img/pizza-vegetariana.webp" alt="Pizza vegetariana con rúcula, cebolla morada, vegetales asados y reducción de balsámico" width="1000" height="1265" loading="lazy" decoding="async">
+        <div class="plato__cuerpo">
+          <h3 class="plato__nombre">Vegetariana</h3>
+          <p class="plato__desc">Zucchini, hongos, tomate, cebolla morada, rúcula fresca y reducción de balsámico.</p>
+          <p class="plato__precio">₡9.500 <span>mediana</span></p>
+        </div>
+      </article>
+    </li>
+    <li class="carrusel__item">
+      <article class="plato">
+        <img class="plato__foto" src="img/pizza-prosciutto.webp" alt="Pizza de jamón serrano con rúcula y lascas de parmesano en caja de Tony's" width="1000" height="1228" loading="lazy" decoding="async">
+        <div class="plato__cuerpo">
+          <h3 class="plato__nombre">Prosciutto e Rúcula</h3>
+          <p class="plato__desc">Jamón serrano, rúcula fresca, lascas de parmesano y aceite de oliva extra virgen.</p>
+          <p class="plato__precio">₡11.500 <span>mediana</span></p>
+        </div>
+      </article>
+    </li>
+    <li class="carrusel__item">
+      <article class="plato">
+        <img class="plato__foto" src="img/pasta-rigatoni.webp" alt="Rigatoni en salsa de tomate con panceta y parmesano" width="1000" height="1215" loading="lazy" decoding="async">
+        <div class="plato__cuerpo">
+          <h3 class="plato__nombre">Rigatoni all&rsquo;Amatriciana</h3>
+          <p class="plato__desc">Panceta, salsa de tomate de la casa, pecorino y pimienta negra. Un clásico romano.</p>
+          <p class="plato__precio">₡8.900</p>
+        </div>
+      </article>
+    </li>
+  </ul>
+</section>
+
+<!-- ======================= CARTA ======================= -->
+<section class="seccion seccion--oscura" id="carta">
+  <div class="envoltura">
+    <p class="rotulo">Carta completa</p>
+    <h2 class="titulo">La carta</h2>
+    <p class="entrada">Pizzas de masa artesanal en dos tamaños: <strong>mediana (30 cm)</strong> y <strong>familiar (40 cm)</strong>. Podés pedir mitad y mitad sin costo extra.</p>
+
+    <div class="pestanas" role="tablist" aria-label="Categorías de la carta">
+      <button class="pestana" data-ver="pizzas" role="tab" aria-selected="true" aria-controls="grupo-pizzas" id="tab-pizzas">Pizzas</button>
+      <button class="pestana" data-ver="pastas" role="tab" aria-selected="false" aria-controls="grupo-pastas" id="tab-pastas">Pastas</button>
+      <button class="pestana" data-ver="grill" role="tab" aria-selected="false" aria-controls="grupo-grill" id="tab-grill">Grill</button>
+      <button class="pestana" data-ver="entradas" role="tab" aria-selected="false" aria-controls="grupo-entradas" id="tab-entradas">Entradas</button>
+      <button class="pestana" data-ver="dulce" role="tab" aria-selected="false" aria-controls="grupo-dulce" id="tab-dulce">Gelato &amp; postres</button>
+      <button class="pestana" data-ver="bebidas" role="tab" aria-selected="false" aria-controls="grupo-bebidas" id="tab-bebidas">Birra &amp; bebidas</button>
+    </div>
+
+    <!-- PIZZAS -->
+    <div class="grupo" data-categoria="pizzas" id="grupo-pizzas" role="tabpanel" aria-labelledby="tab-pizzas" tabindex="0">
+      <div class="carta-encabezado"><span></span><span class="carta-encabezado__p">Mediana</span><span class="carta-encabezado__p">Familiar</span></div>
+      <ul class="carta">
+        <li class="carta__item">
+          <div class="carta__texto"><h3>Margarita</h3><p>Tomate cherry, tomate pera, albahaca, aceite de oliva, mozzarella y salsa de tomate de la casa.</p></div>
+          <div class="carta__precios"><span>₡7.900</span><span>₡11.400</span></div>
+        </li>
+        <li class="carta__item">
+          <div class="carta__texto"><h3>Pepperoni</h3><p>Doble pepperoni, mozzarella, orégano y salsa de tomate de la casa.</p></div>
+          <div class="carta__precios"><span>₡8.900</span><span>₡12.600</span></div>
+        </li>
+        <li class="carta__item">
+          <div class="carta__texto"><h3>Carbonara <em class="etiqueta">Clásico romano</em></h3><p>Panceta, cebolla caramelizada, mozzarella, parmesano y pimienta negra.</p></div>
+          <div class="carta__precios"><span>₡10.900</span><span>₡14.900</span></div>
+        </li>
+        <li class="carta__item">
+          <div class="carta__texto"><h3>Tentación Gorgonzola</h3><p>Jamón serrano, queso gorgonzola, aceitunas negras, albahaca y salsa de tomate de la casa.</p></div>
+          <div class="carta__precios"><span>₡10.900</span><span>₡14.900</span></div>
+        </li>
+        <li class="carta__item">
+          <div class="carta__texto"><h3>Prosciutto e Rúcula</h3><p>Jamón serrano, rúcula fresca, lascas de parmesano y aceite de oliva extra virgen.</p></div>
+          <div class="carta__precios"><span>₡11.500</span><span>₡15.500</span></div>
+        </li>
+        <li class="carta__item">
+          <div class="carta__texto"><h3>Vegetariana <em class="etiqueta etiqueta--verde">Veggie</em></h3><p>Zucchini, hongos, tomate, cebolla morada, rúcula y reducción de balsámico.</p></div>
+          <div class="carta__precios"><span>₡9.500</span><span>₡13.500</span></div>
+        </li>
+        <li class="carta__item">
+          <div class="carta__texto"><h3>Quattro Formaggi</h3><p>Mozzarella, gorgonzola, parmesano y provolone sobre base blanca.</p></div>
+          <div class="carta__precios"><span>₡10.500</span><span>₡14.400</span></div>
+        </li>
+        <li class="carta__item">
+          <div class="carta__texto"><h3>Diavola</h3><p>Salame picante, mozzarella, chile dulce asado y un hilo de miel.</p></div>
+          <div class="carta__precios"><span>₡9.900</span><span>₡13.900</span></div>
+        </li>
+        <li class="carta__item">
+          <div class="carta__texto"><h3>Tony&rsquo;s Suprema</h3><p>Pepperoni, salchicha italiana, hongos, chile dulce, cebolla y aceitunas negras.</p></div>
+          <div class="carta__precios"><span>₡11.900</span><span>₡15.900</span></div>
+        </li>
+      </ul>
+      <p class="carta__nota">Extras: queso adicional ₡1.200 · ingrediente extra ₡900 · borde relleno ₡1.500. Masa sin gluten disponible (₡2.000).</p>
+    </div>
+
+    <!-- PASTAS -->
+    <div class="grupo" data-categoria="pastas" id="grupo-pastas" role="tabpanel" aria-labelledby="tab-pastas" tabindex="0" hidden>
+      <ul class="carta">
+        <li class="carta__item"><div class="carta__texto"><h3>Rigatoni all&rsquo;Amatriciana</h3><p>Panceta, salsa de tomate de la casa, pecorino y pimienta negra.</p></div><div class="carta__precios"><span>₡8.900</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Spaghetti Carbonara</h3><p>Huevo, panceta, pecorino y pimienta negra. Sin crema, como en Roma.</p></div><div class="carta__precios"><span>₡9.400</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Fettuccine Alfredo con pollo</h3><p>Crema de parmesano, pollo a la plancha y perejil fresco.</p></div><div class="carta__precios"><span>₡9.900</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Lasaña de la casa</h3><p>Capas de pasta fresca, boloñesa, bechamel y mozzarella gratinada.</p></div><div class="carta__precios"><span>₡9.900</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Ravioli di Ricotta</h3><p>Ravioli rellenos de ricotta y espinaca en salsa pomodoro y albahaca.</p></div><div class="carta__precios"><span>₡9.600</span></div></li>
+      </ul>
+      <p class="carta__nota">Todas las pastas se sirven con pan de ajo de la casa.</p>
+    </div>
+
+    <!-- GRILL -->
+    <div class="grupo" data-categoria="grill" id="grupo-grill" role="tabpanel" aria-labelledby="tab-grill" tabindex="0" hidden>
+      <ul class="carta">
+        <li class="carta__item"><div class="carta__texto"><h3>Churrasco a la parrilla</h3><p>Corte de res con chimichurri de la casa, papas rústicas y ensalada.</p></div><div class="carta__precios"><span>₡13.900</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Pollo a la toscana</h3><p>Pechuga marinada en hierbas, vegetales asados y puré de papa.</p></div><div class="carta__precios"><span>₡10.900</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Costillas BBQ</h3><p>Costilla de cerdo en cocción lenta, salsa BBQ ahumada y papas gajo.</p></div><div class="carta__precios"><span>₡12.900</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Salmón a la plancha</h3><p>Con mantequilla de limón, espárragos y arroz al perejil.</p></div><div class="carta__precios"><span>₡14.500</span></div></li>
+      </ul>
+    </div>
+
+    <!-- ENTRADAS -->
+    <div class="grupo" data-categoria="entradas" id="grupo-entradas" role="tabpanel" aria-labelledby="tab-entradas" tabindex="0" hidden>
+      <ul class="carta">
+        <li class="carta__item"><div class="carta__texto"><h3>Pan de ajo con mozzarella</h3><p>Masa artesanal, ajo, mantequilla de hierbas y mozzarella gratinada.</p></div><div class="carta__precios"><span>₡4.500</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Bruschette del giorno</h3><p>Tres unidades con tomate, albahaca y aceite de oliva extra virgen.</p></div><div class="carta__precios"><span>₡4.900</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Alitas al horno</h3><p>Ocho unidades. BBQ ahumada, búfalo o al ajillo.</p></div><div class="carta__precios"><span>₡6.500</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Caprese</h3><p>Tomate, mozzarella fresca, albahaca y reducción de balsámico.</p></div><div class="carta__precios"><span>₡5.900</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Arancini</h3><p>Croquetas de risotto rellenas de mozzarella con alioli de la casa.</p></div><div class="carta__precios"><span>₡5.500</span></div></li>
+      </ul>
+    </div>
+
+    <!-- GELATO Y POSTRES -->
+    <div class="grupo" data-categoria="dulce" id="grupo-dulce" role="tabpanel" aria-labelledby="tab-dulce" tabindex="0" hidden>
+      <ul class="carta">
+        <li class="carta__item"><div class="carta__texto"><h3>Gelato artesanal <em class="etiqueta">De la casa</em></h3><p>Copa de dos o tres bochas. Preguntá por los sabores del día.</p></div><div class="carta__precios"><span>₡2.900</span><span>₡3.900</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Affogato</h3><p>Gelato de vainilla bañado en espresso recién hecho.</p></div><div class="carta__precios"><span>₡3.500</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Tiramisú</h3><p>Receta clásica con mascarpone, café y cacao.</p></div><div class="carta__precios"><span>₡4.200</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Cannoli siciliano</h3><p>Dos unidades rellenas de ricotta dulce y chips de chocolate.</p></div><div class="carta__precios"><span>₡4.500</span></div></li>
+      </ul>
+    </div>
+
+    <!-- BEBIDAS -->
+    <div class="grupo" data-categoria="bebidas" id="grupo-bebidas" role="tabpanel" aria-labelledby="tab-bebidas" tabindex="0" hidden>
+      <ul class="carta">
+        <li class="carta__item"><div class="carta__texto"><h3>Birra artesanal</h3><p>Rotativa de cervecerías ticas. Preguntá por la de esta semana.</p></div><div class="carta__precios"><span>₡3.500</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Cerveza nacional</h3><p>Botella 350 ml, bien fría.</p></div><div class="carta__precios"><span>₡2.200</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Vino de la casa</h3><p>Tinto o blanco. Por copa o por botella.</p></div><div class="carta__precios"><span>₡3.200</span><span>₡14.000</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Limonada con hierbabuena</h3><p>Natural, hecha al momento.</p></div><div class="carta__precios"><span>₡2.200</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Gaseosas y té frío</h3><p>Coca-Cola, Fanta, Sprite, té frío de la casa.</p></div><div class="carta__precios"><span>₡1.600</span></div></li>
+        <li class="carta__item"><div class="carta__texto"><h3>Café italiano</h3><p>Espresso, cortado, capuchino o latte.</p></div><div class="carta__precios"><span>₡1.500</span></div></li>
+      </ul>
+    </div>
+
+    <div class="carta__pie">
+      <a class="boton boton--primario" href="https://wa.me/50600000000?text=Hola%20Tony%27s%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <a class="boton boton--linea" href="#reservar">Reservar una mesa</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= GELATO ======================= -->
+<section class="seccion bloque-doble" id="gelato">
+  <div class="envoltura bloque-doble__grid">
+    <div class="bloque-doble__texto">
+      <p class="rotulo">Hecho en casa</p>
+      <h2 class="titulo">Viniste por la pizza.<br>Te quedás por el gelato.</h2>
+      <p>Nuestro gelato se hace aquí mismo, en tandas pequeñas y con sabores que van rotando según lo que esté bueno esa semana. Pistacho, stracciatella, frutos rojos, café… preguntá cuáles hay hoy.</p>
+      <p>Pedilo en copa para la mesa, en cono para llevar, o como <strong>affogato</strong>: una bocha de vainilla ahogada en espresso.</p>
+      <a class="boton boton--linea" href="#visitanos">Vení a probarlo</a>
+    </div>
+    <figure class="bloque-doble__figura">
+      <img src="img/gelato.webp" alt="Copa de gelato artesanal de Tony's con barquillo de chocolate" width="1000" height="972" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<!-- ======================= LA MASA ======================= -->
+<section class="seccion seccion--oscura bloque-doble" id="masa">
+  <div class="envoltura bloque-doble__grid bloque-doble__grid--invertido">
+    <figure class="bloque-doble__figura">
+      <img src="img/pizzaiolo.webp" alt="Pizzaiolo de Tony's estirando la masa en el aire dentro de la cocina" width="1000" height="1203" loading="lazy" decoding="async">
+    </figure>
+    <div class="bloque-doble__texto">
+      <p class="rotulo">La parte que no siempre ves</p>
+      <h2 class="titulo">Todo empieza en la masa</h2>
+      <p>La masa se prepara desde cero y descansa en frío hasta que está lista. Esa espera es la que hace la diferencia: borde aireado, centro delgado y una pizza que se come liviana.</p>
+      <p>La salsa de tomate también es de la casa, y el horno se enciende todos los días antes de abrir. Nada se arma con prisa.</p>
+      <ul class="lista-marcas">
+        <li>Masa de fermentación lenta</li>
+        <li>Salsa de tomate de la casa</li>
+        <li>Mozzarella y quesos seleccionados</li>
+        <li>Horneado al momento del pedido</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= AMBIENTE ======================= -->
+<section class="seccion seccion--foto" id="ambiente">
+  <div class="envoltura">
+    <p class="rotulo">El lugar</p>
+    <h2 class="titulo">Pizza, birra, gelato y música</h2>
+    <p class="entrada">Luces bajas, música puesta y mesas para compartir. Vení con quien quieras: aquí la cena se alarga.</p>
+
+    <div class="galeria">
+      <figure class="galeria__item galeria__item--ancho">
+        <img src="img/ambiente-noche.webp" alt="Dos clientas compartiendo pizza en Tony's de noche, bajo luces colgantes" width="1176" height="1478" loading="lazy" decoding="async">
+        <figcaption>Las noches en Tony&rsquo;s</figcaption>
+      </figure>
+      <figure class="galeria__item">
+        <img src="img/pizza-prosciutto.webp" alt="Caja de Tony's Pizza abierta con pizza de jamón serrano y rúcula" width="1000" height="1228" loading="lazy" decoding="async">
+        <figcaption>Para llevar</figcaption>
+      </figure>
+      <figure class="galeria__item">
+        <img src="img/pasta-rigatoni.webp" alt="Plato de rigatoni servido sobre pared de azulejo negro" width="1000" height="1215" loading="lazy" decoding="async">
+        <figcaption>Pasta hecha al momento</figcaption>
+      </figure>
+      <figure class="galeria__item">
+        <img src="img/pizza-vegetariana.webp" alt="Pizza vegetariana con rúcula y reducción de balsámico" width="1000" height="1265" loading="lazy" decoding="async">
+        <figcaption>Veggie, de verdad</figcaption>
+      </figure>
+      <figure class="galeria__item">
+        <img src="img/pizza-margarita.webp" alt="Pizza Margarita junto al menú impreso de Tony's" width="1000" height="991" loading="lazy" decoding="async">
+        <figcaption>La clásica</figcaption>
+      </figure>
+    </div>
+
+    <p class="galeria__pie">Más fotos todos los días en <a href="https://instagram.com/tonys_pizza_cr" target="_blank" rel="noopener">@tonys_pizza_cr</a></p>
+  </div>
+</section>
+
+<!-- ======================= PEDIR ======================= -->
+<section class="seccion seccion--oscura" id="pedir">
+  <div class="envoltura">
+    <p class="rotulo">Tres formas de pedir</p>
+    <h2 class="titulo">Llevátela a casa</h2>
+
+    <div class="tarjetas">
+      <a class="tarjeta" href="https://wa.me/50600000000?text=Hola%20Tony%27s%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">
+        <svg class="tarjeta__icono" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6a11 11 0 01-4.3-3.8c-.5-.7-.9-1.5-.9-2.3 0-.8.4-1.4.6-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-.9c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.5.3 0 .1 0 .6-.2 1z"/></svg>
+        <h3>Por WhatsApp</h3>
+        <p>La forma más rápida. Escribinos y te confirmamos el tiempo de entrega.</p>
+        <span class="tarjeta__enlace">Abrir chat →</span>
+      </a>
+      <a class="tarjeta" href="tel:+50600000000">
+        <svg class="tarjeta__icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .3 1.9.6 2.8a2 2 0 01-.5 2.1L8.1 9.7a16 16 0 006 6l1.1-1.1a2 2 0 012.1-.5c.9.3 1.8.5 2.8.6a2 2 0 011.9 2.2z"/></svg>
+        <h3>Por teléfono</h3>
+        <p>Si preferís hablarlo, marcanos y armamos el pedido con vos.</p>
+        <span class="tarjeta__enlace">+506 0000-0000 →</span>
+      </a>
+      <a class="tarjeta" href="#visitanos">
+        <svg class="tarjeta__icono" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 13-9 13s-9-7-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <h3>Pasá a recoger</h3>
+        <p>Pedí por WhatsApp, te avisamos cuando salga del horno y la recogés.</p>
+        <span class="tarjeta__enlace">Cómo llegar →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= RESERVAR ======================= -->
+<section class="seccion" id="reservar">
+  <div class="envoltura reserva">
+    <div class="reserva__intro">
+      <p class="rotulo">Mesas</p>
+      <h2 class="titulo">Reservá tu mesa</h2>
+      <p>Llená los datos y se abre WhatsApp con el mensaje listo para enviar. Te confirmamos en pocos minutos.</p>
+      <p class="reserva__aviso">Para grupos de más de 10 personas escribinos directamente: armamos un menú para compartir.</p>
+    </div>
+
+    <form class="reserva__form" id="form-reserva" novalidate>
+      <div class="campo">
+        <label for="r-nombre">Nombre</label>
+        <input id="r-nombre" name="nombre" type="text" autocomplete="name" required placeholder="Tu nombre">
+      </div>
+      <div class="campo">
+        <label for="r-personas">Personas</label>
+        <select id="r-personas" name="personas" required>
+          <option value="2">2 personas</option>
+          <option value="3">3 personas</option>
+          <option value="4">4 personas</option>
+          <option value="5">5 personas</option>
+          <option value="6">6 personas</option>
+          <option value="8">7 u 8 personas</option>
+          <option value="10">9 o 10 personas</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label for="r-fecha">Fecha</label>
+        <input id="r-fecha" name="fecha" type="date" required>
+      </div>
+      <div class="campo">
+        <label for="r-hora">Hora</label>
+        <input id="r-hora" name="hora" type="time" value="19:00" required>
+      </div>
+      <div class="campo campo--ancho">
+        <label for="r-nota">Algo que debamos saber <span class="campo__opcional">(opcional)</span></label>
+        <input id="r-nota" name="nota" type="text" placeholder="Cumpleaños, alergias, mesa afuera…">
+      </div>
+      <div class="campo campo--ancho">
+        <button class="boton boton--primario boton--ancho" type="submit">Enviar por WhatsApp</button>
+        <p class="reserva__pie" id="reserva-aviso" role="status">Se abrirá WhatsApp con el mensaje escrito. Revisalo antes de enviarlo.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ======================= VISITANOS ======================= -->
+<section class="seccion seccion--oscura" id="visitanos">
+  <div class="envoltura visita">
+    <div class="visita__bloque">
+      <p class="rotulo">Dónde estamos</p>
+      <h2 class="titulo">Visitanos</h2>
+      <address class="visita__dato">
+        <strong>Tony&rsquo;s · Pizza, Pasta &amp; Grill</strong><br>
+        Heredia, Costa Rica<br>
+        <span class="por-confirmar">Dirección exacta por confirmar</span>
+      </address>
+      <p class="visita__dato">
+        <strong>Teléfono</strong><br>
+        <a href="tel:+50600000000">+506 0000-0000</a>
+      </p>
+      <p class="visita__dato">
+        <strong>Instagram</strong><br>
+        <a href="https://instagram.com/tonys_pizza_cr" target="_blank" rel="noopener">@tonys_pizza_cr</a>
+      </p>
+      <div class="visita__acciones">
+        <a class="boton boton--primario" href="https://www.google.com/maps/search/?api=1&amp;query=Tony%27s+Pizza+Heredia+Costa+Rica" target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="boton boton--linea" href="https://wa.me/50600000000" target="_blank" rel="noopener">Escribinos</a>
+      </div>
+    </div>
+
+    <div class="visita__bloque">
+      <h3 class="visita__subtitulo">Horario</h3>
+      <table class="horario">
+        <caption class="visually-hidden">Horario de atención de Tony&rsquo;s</caption>
+        <tbody>
+          <tr data-dia="1"><th scope="row">Lunes</th><td>11:30 – 22:00</td></tr>
+          <tr data-dia="2"><th scope="row">Martes</th><td>11:30 – 22:00</td></tr>
+          <tr data-dia="3"><th scope="row">Miércoles</th><td>11:30 – 22:00</td></tr>
+          <tr data-dia="4"><th scope="row">Jueves</th><td>11:30 – 22:00</td></tr>
+          <tr data-dia="5"><th scope="row">Viernes</th><td>11:30 – 23:00</td></tr>
+          <tr data-dia="6"><th scope="row">Sábado</th><td>11:30 – 23:00</td></tr>
+          <tr data-dia="0"><th scope="row">Domingo</th><td>12:00 – 21:00</td></tr>
+        </tbody>
+      </table>
+      <p class="horario__nota">La cocina recibe el último pedido 30 minutos antes del cierre.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PREGUNTAS ======================= -->
+<section class="seccion" id="preguntas">
+  <div class="envoltura envoltura--angosta">
+    <p class="rotulo">Antes de venir</p>
+    <h2 class="titulo">Preguntas frecuentes</h2>
+
+    <details class="pregunta">
+      <summary>¿Hacen delivery?</summary>
+      <div class="pregunta__cuerpo"><p>Sí, repartimos en Heredia centro y alrededores. Escribinos por WhatsApp con tu dirección y te confirmamos si llegamos y cuánto tarda.</p></div>
+    </details>
+    <details class="pregunta">
+      <summary>¿Puedo pedir la pizza mitad y mitad?</summary>
+      <div class="pregunta__cuerpo"><p>Claro, sin costo extra. Elegí dos pizzas del mismo tamaño y se cobra la de mayor precio.</p></div>
+    </details>
+    <details class="pregunta">
+      <summary>¿Tienen opciones vegetarianas o sin gluten?</summary>
+      <div class="pregunta__cuerpo"><p>Tenemos pizza Vegetariana y Quattro Formaggi, varias entradas sin carne y pastas que se pueden pedir sin panceta. La masa sin gluten tiene un costo adicional de ₡2.000; avisanos al hacer el pedido.</p></div>
+    </details>
+    <details class="pregunta">
+      <summary>¿Necesito reservar?</summary>
+      <div class="pregunta__cuerpo"><p>Entre semana casi siempre hay campo. Viernes y sábado por la noche sí conviene reservar, sobre todo si son más de cuatro personas.</p></div>
+    </details>
+    <details class="pregunta">
+      <summary>¿Se puede llegar con niños?</summary>
+      <div class="pregunta__cuerpo"><p>Sí. Tenemos sillas altas y porciones que funcionan bien para compartir en familia.</p></div>
+    </details>
+    <details class="pregunta">
+      <summary>¿Qué formas de pago aceptan?</summary>
+      <div class="pregunta__cuerpo"><p>Efectivo, tarjeta y SINPE Móvil. Para delivery se puede pagar al recibir.</p></div>
+    </details>
+  </div>
+</section>
+</main>
+
+<!-- ======================= PIE ======================= -->
+<footer class="pie">
+  <div class="envoltura pie__grid">
+    <div>
+      <span class="marca__script marca__script--grande">Tony&rsquo;s</span>
+      <p class="pie__lema">Pizza · Birra · Gelato · Música<br>Heredia, Costa Rica</p>
+      <div class="pie__redes">
+        <a href="https://instagram.com/tonys_pizza_cr" target="_blank" rel="noopener" aria-label="Instagram de Tony's">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://wa.me/50600000000" target="_blank" rel="noopener" aria-label="WhatsApp de Tony's">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6a11 11 0 01-4.3-3.8c-.5-.7-.9-1.5-.9-2.3 0-.8.4-1.4.6-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-.9c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.5.3 0 .1 0 .6-.2 1z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <nav class="pie__nav" aria-label="Secciones del sitio">
+      <h2>El sitio</h2>
+      <a href="#carta">Carta</a>
+      <a href="#gelato">Gelato</a>
+      <a href="#masa">La masa</a>
+      <a href="#ambiente">El lugar</a>
+      <a href="#reservar">Reservar</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+
+    <div class="pie__nav">
+      <h2>Horario</h2>
+      <p>Lunes a jueves · 11:30 – 22:00<br>
+         Viernes y sábado · 11:30 – 23:00<br>
+         Domingo · 12:00 – 21:00</p>
+    </div>
+  </div>
+
+  <div class="envoltura pie__legal">
+    <p>© <span id="anio">2026</span> Tony&rsquo;s · Pizza, Pasta &amp; Grill. Todos los derechos reservados.</p>
+    <p class="pie__demo">Sitio de demostración desarrollado por CHREED CO. Menú, precios, teléfono y horarios son datos de ejemplo y deben confirmarse con el restaurante antes de publicar.</p>
+  </div>
+</footer>
+
+<a class="boton whatsapp-flotante" href="https://wa.me/50600000000?text=Hola%20Tony%27s%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" aria-label="Escribir a Tony's por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6a11 11 0 01-4.3-3.8c-.5-.7-.9-1.5-.9-2.3 0-.8.4-1.4.6-1.6.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-.9c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.5.3 0 .1 0 .6-.2 1z"/></svg>
+  <span class="whatsapp-flotante__texto">Pedir</span>
+</a>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
