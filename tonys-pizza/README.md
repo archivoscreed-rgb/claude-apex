@@ -34,6 +34,7 @@ que hay que confirmar con el restaurante antes de poner el sitio en línea.
 ```
 tonys-pizza/
 ├── index.html        Toda la página (una sola, con anclas por sección)
+├── tonys-pizza-demo.html   Todo en un archivo (para mostrar sin hosting)
 ├── css/estilos.css   Estilos + todo el movimiento al final del archivo
 ├── js/app.js         Pestañas, menú, horario, formulario de reserva
 ├── favicon.svg       Ícono de pestaña (provisional)
@@ -136,6 +137,17 @@ Chrome 158 (Playwright), con y sin movimiento reducido:
 - Consola sin errores
 - Pestañas, menú lateral, preguntas y estado del horario funcionando
 - Parallax activo al bajar; con `prefers-reduced-motion: reduce` todo queda estático y visible
+
+---
+
+## Mostrarla sin publicarla
+
+`tonys-pizza-demo.html` es la misma página con el CSS, el JavaScript y las nueve
+fotos incrustados dentro del archivo (1,4 MB). Se abre con doble clic, funciona
+sin conexión y se puede mandar por correo o WhatsApp. Sirve para enseñar la
+propuesta sin tener que subirla a ningún lado.
+
+Se regenera con el script del repositorio cada vez que cambie `index.html`.
 
 ---
 
