@@ -44,17 +44,16 @@ tonys-pizza/
 ### Secciones
 
 1. **Portada** — foto, marca, acción principal y estado «abierto ahora» en vivo
-2. **Tira de valor** — masa artesanal, gelato propio, delivery
-3. **Favoritas de la casa** — carrusel deslizable con 5 platos
-4. **La carta** — 6 categorías con pestañas (33 platos con precios)
-5. **Gelato** — sección propia
-6. **La masa** — el oficio detrás de la pizza
-7. **El lugar** — galería de 5 fotos
-8. **Pedir** — WhatsApp, teléfono, retiro
-9. **Reservar** — formulario que arma el mensaje de WhatsApp
-10. **Visitanos** — dirección, horario (marca el día de hoy) y enlace a Google Maps
-11. **Preguntas frecuentes** — 6 preguntas desplegables
-12. **Pie** — redes, horario y aviso legal
+2. **Lo que más sale** — carrusel deslizable con 5 platos
+3. **La carta** — 6 categorías con pestañas (33 platos con precios)
+4. **Gelato** — sección propia
+5. **La masa** — el oficio detrás de la pizza
+6. **El lugar** — galería de 5 fotos
+7. **Pedir** — WhatsApp, delivery, teléfono y retiro
+8. **Reservar** — formulario que arma el mensaje de WhatsApp
+9. **Visitanos** — dirección, horario (marca el día de hoy) y enlace a Google Maps
+10. **Preguntas frecuentes** — 6 preguntas desplegables
+11. **Pie** — redes, horario y aviso legal
 
 ---
 
@@ -79,7 +78,7 @@ Aplicado con la skill `movimiento-web`. Presupuesto respetado: **un momento fuer
 | Efecto | Dónde | Para qué |
 |---|---|---|
 | **Momento fuerte** · entrada escalonada + profundidad al bajar | Portada | Que la primera pantalla se sienta cuidada |
-| Apoyo 1 · carrusel con foco | Favoritas | Guiar la vista al plato del centro |
+| Apoyo 1 · carrusel con foco (solo escala, sin fundido) | Lo que más sale | Guiar la vista al plato del centro |
 | Apoyo 2 · fundido al cambiar categoría | Carta | Mostrar qué cambió |
 | Apoyo 3 · aparece y late dos veces | Botón flotante de WhatsApp | Guiar a la acción principal |
 
@@ -93,6 +92,39 @@ Más la respuesta al tocar botones y tarjetas, el menú lateral y las preguntas 
 - La foto de portada se ve desde el primer instante (no arranca en opacidad 0, no afecta el LCP)
 - Hover solo con `(hover: hover) and (pointer: fine)`, para que en celular no quede pegado
 - Nada se mueve solo más de 5 s; nada parpadea
+
+---
+
+## Que no parezca hecha con IA
+
+La página se revisó contra la lista de 19 señales que delatan una web generada
+con IA, y se rehízo lo que fallaba.
+
+| Señal | Qué se hizo |
+|---|---|
+| Flechas en los botones | Eliminadas, incluida la flecha de «bajá» de la portada |
+| Puntitos entre palabras | Cero `·` en toda la página; se usan comas y frases normales |
+| Abusar de los antetítulos | Se quitaron los nueve; cada sección arranca por su titular |
+| Fondos color crema | La página pasó a dos tonos oscuros que alternan, como su Instagram |
+| Una palabra en cursiva | Fuera las etiquetas `<em>` tipo «Clásico romano» |
+| Iconos de destellos | Nunca los hubo |
+| Todo metido en tarjetas | El carrusel, el formulario y la sección de pedidos dejaron de ser cajas |
+| La palabra «silencioso» | No aparece |
+| Secciones numeradas | No hay |
+| Puntos verdes | Fuera el punto del encabezado y la píldora verde de «abierto» |
+| Resplandores tras el hero | El gradiente radial se cambió por uno lineal |
+| Fuente Instrument Serif | No se usa (Anton, Yellowtail e Inter) |
+| Bordes izquierdos de color | No hay |
+| Tres tarjetas con iconos | Se eliminaron las dos filas que había |
+| Píldoras sobre el titular | Los botones pasaron de píldora a esquina recta (3 px) |
+| La palabra «real» | No aparece |
+| Estadísticas inventadas | Nunca se pusieron contadores |
+| Frases de dos palabras | Fuera los pies de foto tipo «Para llevar» |
+| Fundidos al hacer scroll | El carrusel enfoca solo con escala; no hay secciones que aparezcan al bajar |
+
+Además, el texto se reescribió con la voz del propio restaurante, tomada de sus
+publicaciones: «Viniste por la pizza. Te quedaste por el gelato», «La parte que
+no siempre ves», «Las cajas cambiaron de dirección. Las ganas de pizza, no».
 
 ---
 

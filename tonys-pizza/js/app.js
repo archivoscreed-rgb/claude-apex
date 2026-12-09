@@ -92,13 +92,9 @@
     if (!cajaEstado) return;
     const e = estadoActual();
     if (e.abierto) {
-      cajaEstado.innerHTML =
-        '<span class="insignia insignia--abierto">Abierto ahora</span>' +
-        '<span>Cerramos a las <strong>' + e.cierra + '</strong></span>';
+      cajaEstado.innerHTML = '<strong>Abierto ahora.</strong> Cerramos a las ' + e.cierra + '.';
     } else if (e.abre) {
-      cajaEstado.innerHTML =
-        '<span class="insignia insignia--cerrado">Cerrado</span>' +
-        '<span>Abrimos ' + e.proximo + ' a las <strong>' + e.abre + '</strong></span>';
+      cajaEstado.innerHTML = '<strong>Cerrado.</strong> Abrimos ' + e.proximo + ' a las ' + e.abre + '.';
     }
   }
   pintarEstado();
